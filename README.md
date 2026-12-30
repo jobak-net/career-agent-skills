@@ -54,6 +54,10 @@ Each skill is a set of instructions you give your own AI assistant (ChatGPT, Cla
 
 The order of `versions` doesn't matter. Only versions listed in `skill.json` are offered, so an unlisted folder (a draft) stays out of Jobak. A listed version without its `SKILL.md` is an error.
 
+## Contributing
+
+Open a pull request into `main`. It merges once the **Validate skills** check passes (`node scripts/validate.mjs`, which also refuses edits to a released version) and a maintainer has approved it.
+
 ## How Jobak reads this repository
 
 Jobak fetches `skill.json` and each `SKILL.md` from this repository's `main` branch (`raw.githubusercontent.com`). It caches a version's content for good and re-reads `skill.json` every few minutes, so a new release shows up in Jobak within minutes of being pushed. GitHub's own CDN can add a few more.
