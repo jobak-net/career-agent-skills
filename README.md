@@ -56,7 +56,7 @@ The order of `versions` doesn't matter. Only versions listed in `skill.json` are
 
 ## Contributing
 
-Open a pull request into `main`. It merges once the **Validate skills** check passes (`node scripts/validate.mjs`, which also refuses edits to a released version) and a maintainer has approved it.
+Open a pull request into `main`. It merges once the **Validate skills** check passes (`node scripts/validate.mjs`, which also refuses edits to a released version) and a maintainer has approved it. Security problems: see [SECURITY.md](SECURITY.md), not a public issue.
 
 ## How Jobak reads this repository
 
