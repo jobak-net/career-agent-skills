@@ -1,0 +1,13 @@
+{
+  "name": "application-questions",
+  "title": "Application questions",
+  "description": "Answers the extra questions on a job application form from your CV, the job posting and the facts you keep for forms, within each word limit, and marks what only you can answer.",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "notes": "First version: answers from your CV, the posting and your standing facts only; word limits; the question's language; a clear list of what it couldn't answer."
+    }
+  ]
+}
